@@ -1,0 +1,11 @@
+Is encapsulation one of the main principles of Object-Oriented Programming?
+yes
+Can a class in Java inherit from multiple superclasses directly?
+no
+Is polymorphism the ability for a method to take on many forms?
+yes
+Do all Java classes have to implement an interface?
+no
+Is abstraction used to hide complex implementation details from the user?
+yes
+

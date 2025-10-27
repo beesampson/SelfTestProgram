@@ -1,0 +1,10 @@
+How many main principles define Object-Oriented Programming?
+4
+In Java, how many access modifiers are there (public, protected, default, private)?
+4
+If a subclass overrides 2 methods and adds 3 new ones, how many total new or changed methods does it have compared to its superclass?
+5
+If a class has 2 attributes and 3 methods, how many members does it have in total?
+5
+How many times can a Java class directly extend another class?
+1

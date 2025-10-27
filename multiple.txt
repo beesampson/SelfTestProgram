@@ -1,0 +1,30 @@
+Which of the following is NOT a principle of Object-Oriented Programming?
+A) Encapsulation
+B) Abstraction
+C) Compilation
+D) Inheritance
+C
+Which keyword is used to create an object in Java?
+A) new
+B) class
+C) extends
+D) this
+A
+Which concept allows a subclass to provide a specific implementation of a method that is already defined in its superclass?
+A) Overloading
+B) Overriding
+C) Encapsulation
+D) Abstraction
+B
+What is the term for wrapping data and methods into a single unit?
+A) Polymorphism
+B) Encapsulation
+C) Inheritance
+D) Abstraction
+B
+Which of the following allows objects of different classes to be treated as objects of a common superclass?
+A) Polymorphism
+B) Aggregation
+C) Encapsulation
+D) Inheritance
+A
